@@ -9,10 +9,10 @@ ReactDOM.createRoot(
   document.getElementById("root")
 ).render(
   <React.StrictMode>
-    {/* <ThemeProvider> */}
+    <ThemeProvider>
       <BrowserRouter>
         <App />
       </BrowserRouter>
-    {/* </ThemeProvider> */}
+    </ThemeProvider>
   </React.StrictMode>
 );
